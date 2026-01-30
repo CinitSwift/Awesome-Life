@@ -23,3 +23,15 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    ```
 
 In the output, you'll be able to open the app in [Expo Go](https://expo.dev/go), a limited sandbox for quickly reviewing App features. You can download this app on your mobile device and scan the QR code, or launch it in an Android/iOS simulator on your machine (you will have to set this up yourself, however).
+
+## 变更文件清单
+- src/navigation/BottomTabNavigator.tsx - 修改Tab配置
+- src/navigation/ProfileStackNavigator.tsx - 新增
+- src/screens/Profile/ProfileScreen.tsx - 新增
+- src/components/ProfileEditModal.tsx - 新增
+- src/components/AvatarEditor.tsx - 新增（未复用AvatarCreator）
+- src/components/AchievementBadge.tsx - 新增
+- src/components/AchievementDetailModal.tsx - 新增（缺少解锁时间）
+- src/types/achievements.ts - 新增
+- convex/achievements.ts - 新增getAchievementsByCouple query
+- convex/friends.ts - 保留未修改
